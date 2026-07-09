@@ -1,0 +1,150 @@
+html {scroll-behavior: smooth;}
+*{margin: 0;padding: 0;box-sizing: border-box;}
+main {
+    max-width: 4000px;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-flow: column;
+    justify-content:end;
+    background-color: #000a14ff;
+}
+#sfondoFoto {
+    z-index: -1000;
+    width: 100%;
+    aspect-ratio: 4/3;
+    background-image: url(sfondo.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;justify-content: center;align-items: center;
+}
+#sfondoFoto img {
+    width: 150px;
+    transform: rotate(-46deg);
+}
+#sfondoFoto a:after {
+    content: "<== Click me";
+}
+
+#merdaccia {
+    height: 1000px;
+}
+
+#content {
+    display: flex;
+    flex-flow: column-reverse;
+    align-items: center;
+    gap: 200px;
+}
+.section {
+    border: 1px solid yellow;
+    position: relative;
+}
+.section:after {
+    content: '';
+    position: absolute;
+    top: -7px;
+    bottom: -7px;
+    left: -7px;
+    right: -7px;
+    background: transparent;
+    border: 2px dotted yellow;
+    border-radius: 7px;
+    z-index: -1;
+}
+#navigatore {
+    padding: 20px;
+    border: 3px solid;
+    color: yellow;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    justify-content: center;
+    border-radius: 10px;
+    position: relative;
+    margin: 6px;
+    width: 70%;
+    max-width: 500px;
+}
+#navigatore:after {
+    content: '';
+    position: absolute;
+    top: -9px;
+    bottom: -9px;
+    left: -9px;
+    right: -9px;
+    background: transparent;
+    border: 3px solid yellow;
+    border-radius: 15px;
+    z-index: -1;
+}
+#navigatore h2 {
+    grid-column: 1 / 3;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#navigatore a {
+    text-align: center;
+    cursor: pointer;
+    text-decoration: underline;
+    width: 100%;
+    margin: 10px;
+    display: flex; flex-flow: row nowrap;justify-content: center; gap: 5px;
+    color:yellow
+}
+h2 img {
+    width: 50px;
+}
+a img {
+    width: 40px;
+}
+
+
+
+
+
+
+#about {
+    display: flex; flex-flow: row wrap; gap: 70px;
+    padding: 50px;
+    color: yellow;
+    width: 90%;
+    max-width: 700px;
+}
+#about img {
+    width: 200px;
+    transform: rotate(6deg);
+}
+a {
+    color: red
+}
+#about > div > div {
+    margin: 40px 0;
+}
+
+
+
+
+#stuff {
+    width: 90%;
+    max-width: 700px;
+    color: yellow;
+    padding: 30px;
+}
+#stuff h2 {
+    margin-bottom: 30px;
+}
+
+
+
+#music {
+    color: yellow;
+    text-align: center;
+    padding: 70px;
+    margin-top: 200px;
+}
+#music img {
+    width: 100px;
+}
